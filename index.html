@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Marca de Ropa | Moda Urbana y Calidad</title>
+    <meta name="description" content="Descubre la colección más exclusiva de moda urbana y ropa de calidad para tu día a día. Envíos rápidos a toda la región.">
+    <meta name="keywords" content="ropa, moda, urbana, tienda online, camisetas, jeans, calidad, México">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header contenedor">
+        <div class="logo">**Tu Marca de Ropa**</div>
+        <nav class="nav-links">
+            <a href="#">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#novedades">Novedades</a>
+            <a href="#contacto-form">Contacto</a>
+        </nav>
+        <div class="nav-buttons">
+            <button class="btn-primario">Ver Carrito</button> 
+        </div>
+    </header>
+
+   
+
+    <section class="hero-section contenedor">
+        <div class="hero-content">
+            <h1 class="titulo-principal">Tu Estilo, Tu Esencia</h1>
+            <p>Descubre nuestra colección exclusiva de prendas cómodas y modernas para el día a día. ¡Envío gratis!</p>
+            <div class="hero-cta-group">
+                <button class="btn-primario">Comprar Ahora</button>
+                <button class="btn-secundario">Ver Guía de Tallas</button>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <h3>300+</h3>
+                    <p>Productos</p>
+                </div>
+                <div class="hero-stat">
+                    <h3>24h</h3>
+                    <p>Envío Rápido</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/imagenes/modelo-con-ropa.png" alt="Modelo vistiendo ropa de la tienda">
+        </div>
+    </section>
+
+ 
+
+    <section class="cards-grid contenedor" id="catalogo">
+        <h2>🔥 Productos Más Vendidos</h2>
+        <a href="detalle-producto.html" class="nft-card">
+            <div class="nft-card-image">
+                <img src="assets/imagenes/camiseta-basica.png" alt="Camiseta Básica de Algodón">
+            </div>
+            <div class="nft-card-info">
+                <h4>Camiseta Clásica</h4>
+                <p>$25.99 USD</p>
+                <button class="btn-primario">Añadir al Carrito</button>
+            </div>
+        </a>
+        
+        <a href="detalle-producto.html" class="nft-card">
+            <div class="nft-card-image">
+                <img src="assets/imagenes/jeans-mujer.png" alt="Jeans de corte recto para mujer">
+            </div>
+            <div class="nft-card-info">
+                <h4>Jeans Slim Fit</h4>
+                <p>$59.99 USD</p>
+                <button class="btn-primario">Añadir al Carrito</button>
+            </div>
+        </a>
+
+        <div class="nft-card">
+            <div class="nft-card-image">
+                <img src="assets/imagenes/hoodie-unisex.png" alt="Sudadera con Capucha Unisex">
+            </div>
+            <div class="nft-card-info">
+                <h4>Sudadera Urbana</h4>
+                <p>$45.00 USD</p>
+                <button class="btn-primario">Añadir al Carrito</button>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <section class="cards-grid contenedor" id="novedades">
+        <h2>✨ Últimas Novedades</h2>
+        <div class="nft-card">
+            <div class="nft-card-image">
+                <img src="assets/imagenes/chaqueta-temporada.png" alt="Chaqueta de la nueva temporada">
+            </div>
+            <div class="nft-card-info">
+                <h4>Chaqueta Bomber</h4>
+                <p>$79.99 USD</p>
+                <button class="btn-primario">Añadir al Carrito</button>
+            </div>
+        </div>
+        
+        <div class="nft-card">
+            <div class="nft-card-image">
+                <img src="assets/imagenes/vestido-verano.png" alt="Vestido ligero de verano">
+            </div>
+            <div class="nft-card-info">
+                <h4>Vestido Ligero</h4>
+                <p>$35.50 USD</p>
+                <button class="btn-primario">Añadir al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    ---
+    <section class="contact-section contenedor" id="contacto-form">
+        <h2>¿Tienes Preguntas? Contáctanos</h2>
+        <div class="contact-grid">
+            
+            <div class="contact-info">
+                <h3>Información de la Tienda</h3>
+                <p>Estamos aquí para ayudarte de Lunes a Viernes, de 9:00 a 18:00.</p>
+                <ul>
+                    <li>📧 Email: info@tumarcade.com</li>
+                    <li>📞 Teléfono: (55) 1234-5678</li>
+                    <li>📍 Dirección: Calle de la Moda #123, Ciudad</li>
+                </ul>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="asunto">Asunto</label>
+                    <select id="asunto" name="asunto">
+                        <option value="consulta">Consulta General</option>
+                        <option value="devolucion">Devoluciones/Cambios</option>
+                        <option value="colaboracion">Colaboración</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Tu Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primario" style="animation: none;">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer id="contacto">
+        <div class="footer-callout">
+            <h2>¡No te pierdas las novedades!</h2>
+            <p style="color:var(--color-texto-secundario); margin-bottom: 20px;">Suscríbete para obtener un 10% de descuento en tu primera compra.</p>
+            <button class="btn-primario" style="animation: none;">Suscribirme</button>
+        </div>
+        
+        <div class="footer-main">
+            <div class="contenedor footer-grid">
+                <div>
+                    <h4>Tu Marca de Ropa</h4>
+                    <p style="color:var(--color-texto-secundario);">La mejor moda urbana, directo a tu armario. Comprometidos con la calidad y la sostenibilidad.</p>
+                    <div class="footer-social-links" style="margin-top: 15px;">
+                        <a href="#">F</a> 
+                        <a href="#">I</a>
+                        <a href="#">T</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Ayuda</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Envíos y Devoluciones</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Nuestra Marca</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Trabaja con Nosotros</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="#contacto-form">Escríbenos</a></li>
+                        <li><a href="#">Teléfono: (55) 1234-5678</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

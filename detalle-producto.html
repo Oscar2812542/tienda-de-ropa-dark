@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeans Slim Fit - Tu Marca de Ropa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header contenedor">
+        <div class="logo">**Tu Marca de Ropa**</div>
+        <nav class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="index.html#catalogo">Catálogo</a>
+            <a href="index.html#novedades">Novedades</a>
+            <a href="index.html#contacto-form">Contacto</a>
+        </nav>
+        <div class="nav-buttons">
+            <button class="btn-primario">Ver Carrito</button> 
+        </div>
+    </header>
+
+    <section class="product-detail contenedor">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img id="main-product-image" src="assets/imagenes/jeans-mujer-frontal.png" alt="Jeans Slim Fit - Vista Frontal">
+            </div>
+            
+            <div class="thumbnail-gallery">
+                <img class="thumbnail active" src="assets/imagenes/jeans-mujer-frontal.png" alt="Vista Frontal" onclick="changeImage('assets/imagenes/jeans-mujer-frontal.png', this)">
+                <img class="thumbnail" src="assets/imagenes/jeans-mujer-trasera.png" alt="Vista Trasera" onclick="changeImage('assets/imagenes/jeans-mujer-trasera.png', this)">
+                <img class="thumbnail" src="assets/imagenes/jeans-mujer-detalle.png" alt="Detalle de Tela" onclick="changeImage('assets/imagenes/jeans-mujer-detalle.png', this)">
+                </div>
+        </div>
+        
+        <div class="product-info">
+            <h1>Jeans Slim Fit - Edición 2024</h1>
+            <p class="product-price">$59.99 USD</p>
+            
+            <div class="product-description">
+                <h3>Descripción</h3>
+                <p>Elaborados con denim premium y un 2% de spandex para un ajuste perfecto. Color índigo oscuro, ideal para cualquier ocasión. Diseño de 5 bolsillos, cierre de cremallera y botón.</p>
+            </div>
+            
+            <div class="option-group">
+                <label for="talla">Talla:</label>
+                <select id="talla" name="talla" class="select-option">
+                    <option value="s">S (Small)</option>
+                    <option value="m">M (Medium)</option>
+                    <option value="l">L (Large)</option>
+                </select>
+            </div>
+
+            <div class="cta-detail-group">
+                <input type="number" value="1" min="1" class="quantity-input">
+                <button class="btn-primario large-btn">Añadir al Carrito</button>
+            </div>
+
+            <div class="delivery-info">
+                <p>🚚 **Envío Rápido:** Recibe tu pedido en 24-48 horas. <a href="#">Ver detalles.</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" style="margin-top: 50px;">
+        <div class="footer-callout">
+             <h2>¡No te pierdas las novedades!</h2>
+             <p style="color:var(--color-texto-secundario); margin-bottom: 20px;">Suscríbete para obtener un 10% de descuento en tu primera compra.</p>
+             <button class="btn-primario" style="animation: none;">Suscribirme</button>
+        </div>
+    </footer>
+
+
+    <script>
+        function changeImage(newSrc, clickedThumbnail) {
+            const mainImage = document.getElementById('main-product-image');
+            
+            // 1. Efecto de Fade Out (para animación de transición)
+            mainImage.style.opacity = 0;
+            
+            // 2. Después de la transición (ej. 300ms), cambia la fuente y hace Fade In
+            setTimeout(() => {
+                mainImage.src = newSrc;
+                mainImage.style.opacity = 1;
+            }, 300); 
+
+            // 3. Remover la clase 'active' de todas las miniaturas
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+
+            // 4. Añadir la clase 'active' a la miniatura clickeada
+            clickedThumbnail.classList.add('active');
+        }
+    </script>
+</body>
+</html>
